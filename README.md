@@ -1,4 +1,4 @@
-# BobFileConverter
+# BigBobFileConverter
 
 A sleek, minimalist **dark-glass** floating file converter widget for Windows. Drag and drop files or entire folders, straight onto the widget and pick your target format from a smooth radial menu.
 
@@ -23,5 +23,5 @@ A sleek, minimalist **dark-glass** floating file converter widget for Windows. D
 | **DOCX** | `PDF` |
 
 > **Note:** `DOCX` → `PDF` requires Microsoft Word installed on Windows.
->
-> 
+
+Feedback or questions? Contact: yusriyaturizki@gmail.com
