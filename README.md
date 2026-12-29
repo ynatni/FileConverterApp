@@ -1,6 +1,6 @@
 # BobFileConverter
 
-A sleek, minimalist **dark-glass** floating file converter widget for Windows. Drag and drop files—or entire folders—straight onto the widget and pick your target format from a smooth radial menu.
+A sleek, minimalist **dark-glass** floating file converter widget for Windows. Drag and drop files or entire folders, straight onto the widget and pick your target format from a smooth radial menu.
 
 ---
 
